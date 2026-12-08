@@ -103,7 +103,8 @@ I'm always open to collaborations! If you're interested in any of these projects
 <!-- </details> -->
 
 ## Credly Badges
-  <!--START_SECTION:badges-->
+
+<!--START_SECTION:badges-->
 [![Prompt Design in Vertex AI Skill Badge](https://images.credly.com/size/80x80/images/cef82b2e-970a-4318-8e59-c3e26b7f5c19/image.png)](https://www.credly.com/badges/c3f923d2-1eab-41fc-9ae9-a43f8bfe9d06)
 [![Chatbot Building Essentials](https://images.credly.com/size/80x80/images/6a583c30-8234-43ae-8b75-8f7b41933d6e/image.png)](https://www.credly.com/badges/d59d7c56-b059-4c87-9eb8-82e861010b8c)
 [![IBM AI Engineering Professional Certificate](https://images.credly.com/size/80x80/images/1019961c-b2c6-40f8-a0c7-5f9d018def76/blob)](https://www.credly.com/badges/59b0776e-b2fe-43bc-978d-91303e910cdb)
