@@ -9,7 +9,7 @@
 
 ### Hi there 👋
 
-- I am a passionate backend engineer with 3 years of experience in Python (Django, FastAPI, etc.) and Node.js. I specialize in building scalable and efficient web applications, and I am always excited to explore new technologies 🚀.
+- I am a passionate backend engineer with 4+ years of experience in Python (Django, FastAPI, etc.), Node.js, Golang etc. I specialize in building scalable and efficient web applications, and I am always excited to explore new technologies 🚀.
 
 - My interests lie in large language models (LLMs) and multi-agent AI systems 🤖. I'm currently venturing into creating an AI workforce automation startup, aiming to revolutionize the way we work with intelligent systems.
 
